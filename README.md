@@ -42,14 +42,6 @@ This project explores smoking habits and recorded health indicators in a dataset
 
 ![Dashboard](screenshots/dashboard.png)
 
-**Page 1:  Overview ,Patient demographics and Health Patterns**
-
-![Overview and demographics](screenshots/dashboard1.png)
-
-**Page 2: Smoking Patterns and health indicators**
-
-![Patterns and health indicators](screenshots/dashboard2.png)
-
 
 ## 6. Key findings
 
